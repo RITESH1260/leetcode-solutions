@@ -23,10 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/RITESH1260/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RITESH1260/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/RITESH1260/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RITESH1260/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
